@@ -1,5 +1,14 @@
 import {cowsay} from 'cowsayjs';
 
-console.log('Hello Boolean!');
+const frasiRandom = [
+    'Ciao, sono una mucca parlante!',
+    'Muuuu! Sono una mucca molto simpatica.',
+    'La vita è moooolto bella!',
+    'Sono una mucca che ama il coding!',
+    'Muuuu! Sono una mucca che sa parlare!',   
+]
 
-console.log(cowsay('Hello, Fede!' ));
+const indiceCasuale = Math.floor(Math.random() * frasiRandom.length);
+const fraseCasuale = frasiRandom[indiceCasuale];
+
+console.log(cowsay(fraseCasuale));
